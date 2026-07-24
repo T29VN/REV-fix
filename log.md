@@ -795,7 +795,7 @@ Hai cách này không tương đương. Vì vậy, **Công thức (18) chắc ch
 =
 
 \begin{cases}
-1,&i=\theta_k,\
+1,&i=\theta_k,\\
 0,&\text{otherwise}.
 \end{cases}
 \tag{19}
@@ -810,7 +810,7 @@ Các vấn đề:
 
 ### Cách sửa
 
-Gọi (\phi_i) là góc thứ (i) trên lưới đầu ra và:
+Gọi \(\phi_i\) là góc thứ \(i\) trên lưới đầu ra và:
 
 \[
 \Theta={\theta_1,\theta_2,\ldots,\theta_K}
@@ -821,7 +821,7 @@ là tập các góc thật. Khi đó:
 \[
 y_i=
 \begin{cases}
-1,&\phi_i\in\Theta,\
+1,&\phi_i\in\Theta,\\
 0,&\phi_i\notin\Theta,
 \end{cases}
 \qquad i=1,2,\ldots,L.
@@ -841,6 +841,8 @@ Trong bài này:
 \]
 
 Công thức mới tự động áp dụng cho hai nguồn hoặc nhiều hơn hai nguồn.
+
+<span style="color: red; font-size: 1em; font-weight: bold;">Cách sửa của AI cho ý này đúng</span>
 
 ---
 
