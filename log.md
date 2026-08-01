@@ -421,7 +421,7 @@ R_{xx}=ASA^H+\sigma_{\text{noise}}^2I.
 \tag{9}
 \]
 
-Nhưng phần giải thích bên dưới lại gọi công suất nhiễu là (\sigma_n^2). Hai ký hiệu này không thống nhất.
+Nhưng phần giải thích bên dưới lại gọi công suất nhiễu là \(\sigma_n^2\). Hai ký hiệu này không thống nhất.
 
 Ngoài ra, câu hiện tại nói:
 
