@@ -215,7 +215,7 @@ Thay phần từ câu:
 
 đến trước Công thức (13) bằng đoạn sau:
 
-> Since the model is implemented on a digital computer, the continuous-time state equation must be discretized. Using the first-order Taylor approximation with a discrete time step (\Delta), we obtain
+> Since the model is implemented on a digital computer, the continuous-time state equation must be discretized. Using the first-order Taylor approximation with a discrete time step \(\Delta\), we obtain
 >
 \[
  h(t+\Delta)\approx h(t)+\Delta h'(t).
